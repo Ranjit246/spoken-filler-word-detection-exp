@@ -1,0 +1,90 @@
+run_dir = /Users/ranjit/Home/filler-research/asr-filler-exp/distilhubert-train-exp/runs/v2_headonly
+device = mps
+train=40520  val=8684  test=8684
+Loading weights:   0%|          | 0/49 [00:00<?, ?it/s]Loading weights: 100%|██████████| 49/49 [00:00<00:00, 21370.58it/s]
+trainable head params = 411,010 / 23,902,978 (1.72%)
+    epoch 1 step   50  loss=0.6836  lr=1.58e-04  rate= 74.5 clips/s
+    epoch 1 step  100  loss=0.6237  lr=3.15e-04  rate= 81.8 clips/s
+    epoch 1 step  150  loss=0.5865  lr=4.73e-04  rate= 85.0 clips/s
+    epoch 1 step  200  loss=0.5610  lr=6.31e-04  rate= 86.5 clips/s
+    epoch 1 step  250  loss=0.5435  lr=7.89e-04  rate= 87.2 clips/s
+    epoch 1 step  300  loss=0.5339  lr=9.46e-04  rate= 87.8 clips/s
+    epoch 1 step  350  loss=0.5235  lr=1.00e-03  rate= 88.2 clips/s
+    epoch 1 step  400  loss=0.5171  lr=9.98e-04  rate= 88.6 clips/s
+    epoch 1 step  450  loss=0.5090  lr=9.95e-04  rate= 89.0 clips/s
+    epoch 1 step  500  loss=0.5052  lr=9.90e-04  rate= 89.2 clips/s
+    epoch 1 step  550  loss=0.5017  lr=9.84e-04  rate= 89.4 clips/s
+    epoch 1 step  600  loss=0.4982  lr=9.76e-04  rate= 89.8 clips/s
+    epoch 1 done  avg_loss=0.4958  elapsed=450.5s
+  val @epoch1              n= 8684  acc=0.7780  f1=0.7878  auc=0.8721  (tn=3178 fp=1162 fn=766 tp=3578)
+    epoch 2 step   50  loss=0.4446  lr=9.60e-04  rate= 91.1 clips/s
+    epoch 2 step  100  loss=0.4353  lr=9.48e-04  rate= 91.1 clips/s
+    epoch 2 step  150  loss=0.4324  lr=9.35e-04  rate= 90.9 clips/s
+    epoch 2 step  200  loss=0.4270  lr=9.21e-04  rate= 90.7 clips/s
+    epoch 2 step  250  loss=0.4247  lr=9.06e-04  rate= 90.7 clips/s
+    epoch 2 step  300  loss=0.4231  lr=8.89e-04  rate= 90.8 clips/s
+    epoch 2 step  350  loss=0.4215  lr=8.71e-04  rate= 90.7 clips/s
+    epoch 2 step  400  loss=0.4190  lr=8.52e-04  rate= 90.7 clips/s
+    epoch 2 step  450  loss=0.4164  lr=8.32e-04  rate= 90.6 clips/s
+    epoch 2 step  500  loss=0.4147  lr=8.11e-04  rate= 90.6 clips/s
+    epoch 2 step  550  loss=0.4132  lr=7.89e-04  rate= 90.6 clips/s
+    epoch 2 step  600  loss=0.4110  lr=7.66e-04  rate= 90.6 clips/s
+    epoch 2 done  avg_loss=0.4115  elapsed=447.3s
+  val @epoch2              n= 8684  acc=0.7805  f1=0.7850  auc=0.8734  (tn=3299 fp=1041 fn=865 tp=3479)
+    epoch 3 step   50  loss=0.3884  lr=7.26e-04  rate= 97.0 clips/s
+    epoch 3 step  100  loss=0.3905  lr=7.01e-04  rate= 97.3 clips/s
+    epoch 3 step  150  loss=0.3829  lr=6.75e-04  rate= 97.5 clips/s
+    epoch 3 step  200  loss=0.3781  lr=6.49e-04  rate= 97.6 clips/s
+    epoch 3 step  250  loss=0.3752  lr=6.23e-04  rate= 97.7 clips/s
+    epoch 3 step  300  loss=0.3767  lr=5.96e-04  rate= 97.7 clips/s
+    epoch 3 step  350  loss=0.3778  lr=5.69e-04  rate= 97.7 clips/s
+    epoch 3 step  400  loss=0.3753  lr=5.42e-04  rate= 97.7 clips/s
+    epoch 3 step  450  loss=0.3721  lr=5.14e-04  rate= 97.7 clips/s
+    epoch 3 step  500  loss=0.3708  lr=4.87e-04  rate= 97.7 clips/s
+    epoch 3 step  550  loss=0.3712  lr=4.59e-04  rate= 97.7 clips/s
+    epoch 3 step  600  loss=0.3702  lr=4.32e-04  rate= 97.8 clips/s
+    epoch 3 done  avg_loss=0.3691  elapsed=415.0s
+  val @epoch3              n= 8684  acc=0.7943  f1=0.7957  auc=0.8813  (tn=3421 fp=919 fn=867 tp=3477)
+    epoch 4 step   50  loss=0.3089  lr=3.86e-04  rate= 89.6 clips/s
+    epoch 4 step  100  loss=0.3274  lr=3.60e-04  rate= 90.5 clips/s
+    epoch 4 step  150  loss=0.3254  lr=3.33e-04  rate= 91.3 clips/s
+    epoch 4 step  200  loss=0.3315  lr=3.08e-04  rate= 91.7 clips/s
+    epoch 4 step  250  loss=0.3336  lr=2.83e-04  rate= 91.6 clips/s
+    epoch 4 step  300  loss=0.3305  lr=2.58e-04  rate= 91.4 clips/s
+    epoch 4 step  350  loss=0.3300  lr=2.34e-04  rate= 91.7 clips/s
+    epoch 4 step  400  loss=0.3278  lr=2.12e-04  rate= 92.6 clips/s
+    epoch 4 step  450  loss=0.3268  lr=1.89e-04  rate= 93.1 clips/s
+    epoch 4 step  500  loss=0.3261  lr=1.68e-04  rate= 93.0 clips/s
+    epoch 4 step  550  loss=0.3252  lr=1.48e-04  rate= 92.8 clips/s
+    epoch 4 step  600  loss=0.3244  lr=1.29e-04  rate= 92.6 clips/s
+    epoch 4 done  avg_loss=0.3231  elapsed=438.1s
+  val @epoch4              n= 8684  acc=0.7955  f1=0.7936  auc=0.8868  (tn=3494 fp=846 fn=930 tp=3414)
+    epoch 5 step   50  loss=0.2923  lr=9.99e-05  rate= 90.3 clips/s
+    epoch 5 step  100  loss=0.2949  lr=8.40e-05  rate= 90.8 clips/s
+    epoch 5 step  150  loss=0.2941  lr=6.93e-05  rate= 91.1 clips/s
+    epoch 5 step  200  loss=0.2946  lr=5.60e-05  rate= 91.5 clips/s
+    epoch 5 step  250  loss=0.2927  lr=4.40e-05  rate= 91.9 clips/s
+    epoch 5 step  300  loss=0.2937  lr=3.34e-05  rate= 92.1 clips/s
+    epoch 5 step  350  loss=0.2946  lr=2.43e-05  rate= 92.3 clips/s
+    epoch 5 step  400  loss=0.2938  lr=1.65e-05  rate= 92.3 clips/s
+    epoch 5 step  450  loss=0.2935  lr=1.02e-05  rate= 92.4 clips/s
+    epoch 5 step  500  loss=0.2928  lr=5.43e-06  rate= 92.4 clips/s
+    epoch 5 step  550  loss=0.2902  lr=2.14e-06  rate= 92.3 clips/s
+    epoch 5 step  600  loss=0.2910  lr=3.50e-07  rate= 92.4 clips/s
+    epoch 5 done  avg_loss=0.2909  elapsed=438.2s
+  val @epoch5              n= 8684  acc=0.7957  f1=0.7957  auc=0.8876  (tn=3456 fp=884 fn=890 tp=3454)
+
+best val AUC = 0.8876
+
+=== Final evaluation ===
+  val                      n= 8684  acc=0.7957  f1=0.7957  auc=0.8876  (tn=3456 fp=884 fn=890 tp=3454)
+  test_full                n= 8684  acc=0.8045  f1=0.8054  auc=0.8857  (tn=3472 fp=872 fn=826 tp=3514)
+  test_uuid_disjoint       n= 2144  acc=0.8013  f1=0.7790  auc=0.8855  (tn=967 fp=213 fn=213 tp=751)
+
+Stratified test metrics by augmentation tag:
+  test/aug1_noise          n= 2171  acc=0.7982  f1=0.7982  auc=0.8846  (tn=867 fp=219 fn=219 tp=866)
+  test/aug2_slow           n= 2171  acc=0.8079  f1=0.8128  auc=0.8855  (tn=849 fp=237 fn=180 tp=905)
+  test/aug3_fast           n= 2171  acc=0.8010  f1=0.7987  auc=0.8861  (tn=882 fp=204 fn=228 tp=857)
+  test/orig                n= 2171  acc=0.8107  f1=0.8117  auc=0.8887  (tn=874 fp=212 fn=199 tp=886)
+
+saved -> /Users/ranjit/Home/filler-research/asr-filler-exp/distilhubert-train-exp/runs/v2_headonly

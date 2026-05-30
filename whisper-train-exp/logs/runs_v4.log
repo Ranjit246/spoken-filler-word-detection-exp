@@ -1,0 +1,92 @@
+run_dir = /Users/ranjit/Home/filler-research/whisper-tiny-exp/train-exp/runs/v4_masked_energy
+device = mps
+feature extractor: chunk_length=2s, n_samples=32000, nb_max_frames=200
+train=40520  val=8684  test=8684
+Loading weights:   0%|          | 0/167 [00:00<?, ?it/s]Loading weights: 100%|██████████| 167/167 [00:00<00:00, 18427.04it/s]
+encoder_frames = 100  d_model = 384
+trainable params = 214,402 / 7,885,186
+    epoch 1 step   50  loss=0.7209  lr=1.58e-04  rate=305.7 clips/s
+    epoch 1 step  100  loss=0.6747  lr=3.15e-04  rate=494.8 clips/s
+    epoch 1 step  150  loss=0.6453  lr=4.73e-04  rate=623.1 clips/s
+    epoch 1 step  200  loss=0.6133  lr=6.31e-04  rate=712.7 clips/s
+    epoch 1 step  250  loss=0.5931  lr=7.89e-04  rate=782.9 clips/s
+    epoch 1 step  300  loss=0.5793  lr=9.46e-04  rate=838.5 clips/s
+    epoch 1 step  350  loss=0.5643  lr=1.00e-03  rate=882.8 clips/s
+    epoch 1 step  400  loss=0.5552  lr=9.98e-04  rate=919.7 clips/s
+    epoch 1 step  450  loss=0.5451  lr=9.95e-04  rate=950.5 clips/s
+    epoch 1 step  500  loss=0.5387  lr=9.90e-04  rate=976.9 clips/s
+    epoch 1 step  550  loss=0.5334  lr=9.84e-04  rate=999.6 clips/s
+    epoch 1 step  600  loss=0.5277  lr=9.76e-04  rate=1019.4 clips/s
+    epoch 1 done  avg_loss=0.5251  elapsed=39.3s
+  v4 val @epoch1           n= 8684  acc=0.7682  f1=0.7660  auc=0.8497  (tn=3377 fp=963 fn=1050 tp=3294)
+    epoch 2 step   50  loss=0.4466  lr=9.60e-04  rate=1267.6 clips/s
+    epoch 2 step  100  loss=0.4411  lr=9.48e-04  rate=1275.3 clips/s
+    epoch 2 step  150  loss=0.4438  lr=9.35e-04  rate=1284.1 clips/s
+    epoch 2 step  200  loss=0.4404  lr=9.21e-04  rate=1281.4 clips/s
+    epoch 2 step  250  loss=0.4394  lr=9.06e-04  rate=1279.5 clips/s
+    epoch 2 step  300  loss=0.4368  lr=8.89e-04  rate=1281.1 clips/s
+    epoch 2 step  350  loss=0.4364  lr=8.71e-04  rate=1282.1 clips/s
+    epoch 2 step  400  loss=0.4339  lr=8.52e-04  rate=1282.5 clips/s
+    epoch 2 step  450  loss=0.4320  lr=8.32e-04  rate=1283.2 clips/s
+    epoch 2 step  500  loss=0.4310  lr=8.11e-04  rate=1283.4 clips/s
+    epoch 2 step  550  loss=0.4322  lr=7.89e-04  rate=1282.9 clips/s
+    epoch 2 step  600  loss=0.4299  lr=7.66e-04  rate=1283.6 clips/s
+    epoch 2 done  avg_loss=0.4288  elapsed=31.6s
+  v4 val @epoch2           n= 8684  acc=0.7708  f1=0.7754  auc=0.8615  (tn=3259 fp=1081 fn=909 tp=3435)
+    epoch 3 step   50  loss=0.3787  lr=7.26e-04  rate=1261.4 clips/s
+    epoch 3 step  100  loss=0.3877  lr=7.01e-04  rate=1279.9 clips/s
+    epoch 3 step  150  loss=0.3782  lr=6.75e-04  rate=1286.1 clips/s
+    epoch 3 step  200  loss=0.3792  lr=6.49e-04  rate=1289.4 clips/s
+    epoch 3 step  250  loss=0.3802  lr=6.23e-04  rate=1291.0 clips/s
+    epoch 3 step  300  loss=0.3772  lr=5.96e-04  rate=1288.6 clips/s
+    epoch 3 step  350  loss=0.3758  lr=5.69e-04  rate=1283.6 clips/s
+    epoch 3 step  400  loss=0.3772  lr=5.42e-04  rate=1284.4 clips/s
+    epoch 3 step  450  loss=0.3754  lr=5.14e-04  rate=1285.2 clips/s
+    epoch 3 step  500  loss=0.3751  lr=4.87e-04  rate=1286.4 clips/s
+    epoch 3 step  550  loss=0.3752  lr=4.59e-04  rate=1286.7 clips/s
+    epoch 3 step  600  loss=0.3762  lr=4.32e-04  rate=1284.0 clips/s
+    epoch 3 done  avg_loss=0.3749  elapsed=31.6s
+  v4 val @epoch3           n= 8684  acc=0.7784  f1=0.7742  auc=0.8652  (tn=3462 fp=878 fn=1046 tp=3298)
+    epoch 4 step   50  loss=0.3074  lr=3.86e-04  rate=1266.3 clips/s
+    epoch 4 step  100  loss=0.3123  lr=3.60e-04  rate=1269.3 clips/s
+    epoch 4 step  150  loss=0.3115  lr=3.33e-04  rate=1276.7 clips/s
+    epoch 4 step  200  loss=0.3061  lr=3.08e-04  rate=1281.5 clips/s
+    epoch 4 step  250  loss=0.3096  lr=2.83e-04  rate=1284.5 clips/s
+    epoch 4 step  300  loss=0.3125  lr=2.58e-04  rate=1286.2 clips/s
+    epoch 4 step  350  loss=0.3154  lr=2.34e-04  rate=1287.9 clips/s
+    epoch 4 step  400  loss=0.3133  lr=2.12e-04  rate=1289.7 clips/s
+    epoch 4 step  450  loss=0.3154  lr=1.89e-04  rate=1291.1 clips/s
+    epoch 4 step  500  loss=0.3172  lr=1.68e-04  rate=1292.3 clips/s
+    epoch 4 step  550  loss=0.3160  lr=1.48e-04  rate=1293.3 clips/s
+    epoch 4 step  600  loss=0.3170  lr=1.29e-04  rate=1294.1 clips/s
+    epoch 4 done  avg_loss=0.3164  elapsed=31.3s
+  v4 val @epoch4           n= 8684  acc=0.7774  f1=0.7705  auc=0.8613  (tn=3507 fp=833 fn=1100 tp=3244)
+    epoch 5 step   50  loss=0.2692  lr=9.99e-05  rate=1283.1 clips/s
+    epoch 5 step  100  loss=0.2772  lr=8.40e-05  rate=1293.0 clips/s
+    epoch 5 step  150  loss=0.2839  lr=6.93e-05  rate=1296.3 clips/s
+    epoch 5 step  200  loss=0.2849  lr=5.60e-05  rate=1297.9 clips/s
+    epoch 5 step  250  loss=0.2813  lr=4.40e-05  rate=1299.1 clips/s
+    epoch 5 step  300  loss=0.2809  lr=3.34e-05  rate=1299.8 clips/s
+    epoch 5 step  350  loss=0.2807  lr=2.43e-05  rate=1300.3 clips/s
+    epoch 5 step  400  loss=0.2795  lr=1.65e-05  rate=1300.7 clips/s
+    epoch 5 step  450  loss=0.2788  lr=1.02e-05  rate=1301.1 clips/s
+    epoch 5 step  500  loss=0.2780  lr=5.43e-06  rate=1301.3 clips/s
+    epoch 5 step  550  loss=0.2778  lr=2.14e-06  rate=1301.5 clips/s
+    epoch 5 step  600  loss=0.2761  lr=3.50e-07  rate=1301.5 clips/s
+    epoch 5 done  avg_loss=0.2755  elapsed=31.1s
+  v4 val @epoch5           n= 8684  acc=0.7767  f1=0.7769  auc=0.8629  (tn=3369 fp=971 fn=968 tp=3376)
+
+best val AUC = 0.8652
+
+=== Final evaluation ===
+  val                      n= 8684  acc=0.7784  f1=0.7742  auc=0.8652  (tn=3462 fp=878 fn=1046 tp=3298)
+  test_full                n= 8684  acc=0.7868  f1=0.7800  auc=0.8652  (tn=3551 fp=793 fn=1058 tp=3282)
+  test_uuid_disjoint       n= 2144  acc=0.7840  f1=0.7512  auc=0.8665  (tn=982 fp=198 fn=265 tp=699)
+
+Stratified test metrics by augmentation tag:
+  test/aug1_noise          n= 2171  acc=0.7969  f1=0.7911  auc=0.8689  (tn=895 fp=191 fn=250 tp=835)
+  test/aug2_slow           n= 2171  acc=0.7835  f1=0.7798  auc=0.8669  (tn=869 fp=217 fn=253 tp=832)
+  test/aug3_fast           n= 2171  acc=0.7784  f1=0.7671  auc=0.8566  (tn=898 fp=188 fn=293 tp=792)
+  test/orig                n= 2171  acc=0.7886  f1=0.7819  auc=0.8689  (tn=889 fp=197 fn=262 tp=823)
+
+saved -> /Users/ranjit/Home/filler-research/whisper-tiny-exp/train-exp/runs/v4_masked_energy

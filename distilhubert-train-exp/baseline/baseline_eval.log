@@ -1,0 +1,70 @@
+/Users/ranjit/Home/filler-research/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1184: FutureWarning: 'n_jobs' has no effect since 1.8 and will be removed in 1.10. You provided 'n_jobs=-1', please leave it unspecified.
+  warnings.warn(msg, category=FutureWarning)
+/Users/ranjit/Home/filler-research/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1184: FutureWarning: 'n_jobs' has no effect since 1.8 and will be removed in 1.10. You provided 'n_jobs=-1', please leave it unspecified.
+  warnings.warn(msg, category=FutureWarning)
+device = mps
+loading features...
+  train: 40520 rows
+  val:   8684 rows
+  test:  8684 rows
+  test uuid-disjoint from train: 2144 rows (24.7% of test)
+
+======================================================================
+Pool: mean_full
+======================================================================
+
+[LR] fitting...
+[LR] fit done in 2.0s
+  LR val                   n= 8684  acc=0.7631  f1=0.7615  auc=0.8498  (tn=3343 fp=997 fn=1060 tp=3284)
+  LR test_full             n= 8684  acc=0.7681  f1=0.7686  auc=0.8530  (tn=3326 fp=1018 fn=996 tp=3344)
+  LR test_uuid_disjoint    n= 2144  acc=0.7761  f1=0.7505  auc=0.8640  (tn=942 fp=238 fn=242 tp=722)
+
+[MLP] training...
+    epoch   1  loss=0.4821  val_auc=0.8595  best=0.8595
+    epoch   2  loss=0.4316  val_auc=0.8684  best=0.8684
+    epoch   4  loss=0.3968  val_auc=0.8723  best=0.8723
+    epoch   5  loss=0.3808  val_auc=0.8710  best=0.8723
+    epoch   7  loss=0.3549  val_auc=0.8734  best=0.8734
+    epoch  10  loss=0.3241  val_auc=0.8714  best=0.8734
+    early stop at epoch 12 (no improvement for 5 epochs)
+[MLP] training done in 1.8s
+  MLP val                  n= 8684  acc=0.7839  f1=0.7792  auc=0.8734  (tn=3495 fp=845 fn=1032 tp=3312)
+  MLP test_full            n= 8684  acc=0.7801  f1=0.7762  auc=0.8652  (tn=3462 fp=882 fn=1028 tp=3312)
+  MLP test_uuid_disjoint   n= 2144  acc=0.7836  f1=0.7489  auc=0.8693  (tn=988 fp=192 fn=272 tp=692)
+
+======================================================================
+Pool: mean_masked
+======================================================================
+
+[LR] fitting...
+[LR] fit done in 1.8s
+  LR val                   n= 8684  acc=0.7798  f1=0.7767  auc=0.8649  (tn=3447 fp=893 fn=1019 tp=3325)
+  LR test_full             n= 8684  acc=0.7754  f1=0.7739  auc=0.8615  (tn=3396 fp=948 fn=1002 tp=3338)
+  LR test_uuid_disjoint    n= 2144  acc=0.7799  f1=0.7529  auc=0.8697  (tn=953 fp=227 fn=245 tp=719)
+
+[MLP] training...
+    epoch   1  loss=0.4749  val_auc=0.8614  best=0.8614
+    epoch   2  loss=0.4252  val_auc=0.8719  best=0.8719
+    epoch   3  loss=0.4048  val_auc=0.8732  best=0.8732
+    epoch   4  loss=0.3908  val_auc=0.8777  best=0.8777
+    epoch   5  loss=0.3752  val_auc=0.8778  best=0.8778
+    epoch   7  loss=0.3510  val_auc=0.8782  best=0.8782
+    epoch  10  loss=0.3221  val_auc=0.8808  best=0.8808
+    epoch  13  loss=0.2977  val_auc=0.8809  best=0.8809
+    epoch  15  loss=0.2865  val_auc=0.8734  best=0.8809
+    early stop at epoch 18 (no improvement for 5 epochs)
+[MLP] training done in 2.1s
+  MLP val                  n= 8684  acc=0.7930  f1=0.7919  auc=0.8809  (tn=3465 fp=875 fn=923 tp=3421)
+  MLP test_full            n= 8684  acc=0.7878  f1=0.7888  auc=0.8740  (tn=3399 fp=945 fn=898 tp=3442)
+  MLP test_uuid_disjoint   n= 2144  acc=0.7920  f1=0.7687  auc=0.8827  (tn=957 fp=223 fn=223 tp=741)
+
+======================================================================
+Summary (test_uuid_disjoint AUC is the honest number to beat)
+======================================================================
+model    pool            val AUC   test AUC  disjoint AUC
+logreg   mean_full        0.8498     0.8530        0.8640
+mlp      mean_full        0.8734     0.8652        0.8693
+logreg   mean_masked      0.8649     0.8615        0.8697
+mlp      mean_masked      0.8809     0.8740        0.8827
+
+wrote /Users/ranjit/Home/filler-research/asr-filler-exp/distilhubert-train-exp/baseline/baseline_results.json

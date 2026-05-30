@@ -1,0 +1,12 @@
+whisper-train-exp/baseline/features
+whisper-train-exp/baseline-4-run/model
+whisper-train-exp/encoder-test/PTT-20260513-WA0003.wav
+whisper-train-exp/encoder-test/audio_transcript.txt
+whisper-train-exp/features_full
+whisper-train-exp/runs
+whisper-train-exp/temporal-head/runs
+smart-turn
+dataset
+distilhubert-train-exp/baseline/features
+distilhubert-train-exp/baseline-4-run/model
+distilhubert-train-exp/runs

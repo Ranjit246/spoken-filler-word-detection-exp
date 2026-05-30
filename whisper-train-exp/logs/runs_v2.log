@@ -1,0 +1,97 @@
+run_dir = /Users/ranjit/Home/filler-research/whisper-tiny-exp/train-exp/runs/v2_headonly
+device = mps
+feature extractor: chunk_length=2s, n_samples=32000, nb_max_frames=200
+train=40520  val=8684  test=8684
+Loading weights:   0%|          | 0/167 [00:00<?, ?it/s]Loading weights: 100%|██████████| 167/167 [00:00<00:00, 11558.56it/s]
+encoder_frames = 100, d_model = 384
+total params: 7,885,186
+
+>>> phase1_head: 5 epochs, head_lr=0.001, encoder_lr=None, trainable params = 214,402
+    epoch 1 step    50  loss=0.7440  lr=1.58e-04  rate=312.0 clips/s
+    epoch 1 step   100  loss=0.6775  lr=3.15e-04  rate=503.7 clips/s
+    epoch 1 step   150  loss=0.6286  lr=4.73e-04  rate=633.6 clips/s
+    epoch 1 step   200  loss=0.5917  lr=6.31e-04  rate=727.6 clips/s
+    epoch 1 step   250  loss=0.5671  lr=7.89e-04  rate=798.6 clips/s
+    epoch 1 step   300  loss=0.5490  lr=9.46e-04  rate=854.0 clips/s
+    epoch 1 step   350  loss=0.5324  lr=1.00e-03  rate=898.5 clips/s
+    epoch 1 step   400  loss=0.5212  lr=9.98e-04  rate=935.0 clips/s
+    epoch 1 step   450  loss=0.5109  lr=9.95e-04  rate=964.5 clips/s
+    epoch 1 step   500  loss=0.5038  lr=9.90e-04  rate=990.5 clips/s
+    epoch 1 step   550  loss=0.4980  lr=9.84e-04  rate=1013.0 clips/s
+    epoch 1 step   600  loss=0.4915  lr=9.76e-04  rate=1032.0 clips/s
+    epoch 1 done  avg_loss=0.4888  elapsed=38.9s
+  phase1_head val @epoch1  n= 8684  acc=0.7906  f1=0.7779  auc=0.8830  (tn=3683 fp=657 fn=1161 tp=3183)
+    epoch 2 step    50  loss=0.4063  lr=9.60e-04  rate=1286.7 clips/s
+    epoch 2 step   100  loss=0.3991  lr=9.48e-04  rate=1295.0 clips/s
+    epoch 2 step   150  loss=0.3974  lr=9.35e-04  rate=1298.0 clips/s
+    epoch 2 step   200  loss=0.3934  lr=9.21e-04  rate=1294.5 clips/s
+    epoch 2 step   250  loss=0.3909  lr=9.06e-04  rate=1292.9 clips/s
+    epoch 2 step   300  loss=0.3892  lr=8.89e-04  rate=1288.9 clips/s
+    epoch 2 step   350  loss=0.3869  lr=8.71e-04  rate=1289.3 clips/s
+    epoch 2 step   400  loss=0.3862  lr=8.52e-04  rate=1290.2 clips/s
+    epoch 2 step   450  loss=0.3846  lr=8.32e-04  rate=1290.7 clips/s
+    epoch 2 step   500  loss=0.3829  lr=8.11e-04  rate=1288.1 clips/s
+    epoch 2 step   550  loss=0.3833  lr=7.89e-04  rate=1288.0 clips/s
+    epoch 2 step   600  loss=0.3812  lr=7.66e-04  rate=1287.6 clips/s
+    epoch 2 done  avg_loss=0.3792  elapsed=31.5s
+  phase1_head val @epoch2  n= 8684  acc=0.8017  f1=0.7934  auc=0.8875  (tn=3655 fp=685 fn=1037 tp=3307)
+    epoch 3 step    50  loss=0.3241  lr=7.26e-04  rate=1266.3 clips/s
+    epoch 3 step   100  loss=0.3338  lr=7.01e-04  rate=1275.7 clips/s
+    epoch 3 step   150  loss=0.3242  lr=6.75e-04  rate=1279.4 clips/s
+    epoch 3 step   200  loss=0.3228  lr=6.49e-04  rate=1274.5 clips/s
+    epoch 3 step   250  loss=0.3249  lr=6.23e-04  rate=1272.9 clips/s
+    epoch 3 step   300  loss=0.3217  lr=5.96e-04  rate=1275.4 clips/s
+    epoch 3 step   350  loss=0.3202  lr=5.69e-04  rate=1271.5 clips/s
+    epoch 3 step   400  loss=0.3212  lr=5.42e-04  rate=1271.1 clips/s
+    epoch 3 step   450  loss=0.3193  lr=5.14e-04  rate=1272.5 clips/s
+    epoch 3 step   500  loss=0.3187  lr=4.87e-04  rate=1273.7 clips/s
+    epoch 3 step   550  loss=0.3187  lr=4.59e-04  rate=1274.7 clips/s
+    epoch 3 step   600  loss=0.3178  lr=4.32e-04  rate=1275.5 clips/s
+    epoch 3 done  avg_loss=0.3172  elapsed=31.8s
+  phase1_head val @epoch3  n= 8684  acc=0.8018  f1=0.8004  auc=0.8888  (tn=3513 fp=827 fn=894 tp=3450)
+    epoch 4 step    50  loss=0.2348  lr=3.86e-04  rate=1201.8 clips/s
+    epoch 4 step   100  loss=0.2443  lr=3.60e-04  rate=1233.3 clips/s
+    epoch 4 step   150  loss=0.2451  lr=3.33e-04  rate=1246.2 clips/s
+    epoch 4 step   200  loss=0.2468  lr=3.08e-04  rate=1246.6 clips/s
+    epoch 4 step   250  loss=0.2509  lr=2.83e-04  rate=1252.9 clips/s
+    epoch 4 step   300  loss=0.2535  lr=2.58e-04  rate=1251.5 clips/s
+    epoch 4 step   350  loss=0.2558  lr=2.34e-04  rate=1246.3 clips/s
+    epoch 4 step   400  loss=0.2544  lr=2.12e-04  rate=1231.7 clips/s
+    epoch 4 step   450  loss=0.2548  lr=1.89e-04  rate=1224.6 clips/s
+    epoch 4 step   500  loss=0.2555  lr=1.68e-04  rate=1222.0 clips/s
+    epoch 4 step   550  loss=0.2548  lr=1.48e-04  rate=1221.7 clips/s
+    epoch 4 step   600  loss=0.2549  lr=1.29e-04  rate=1223.8 clips/s
+    epoch 4 done  avg_loss=0.2543  elapsed=33.0s
+  phase1_head val @epoch4  n= 8684  acc=0.7949  f1=0.7882  auc=0.8845  (tn=3590 fp=750 fn=1031 tp=3313)
+    epoch 5 step    50  loss=0.2072  lr=9.99e-05  rate=1220.6 clips/s
+    epoch 5 step   100  loss=0.2147  lr=8.40e-05  rate=1229.2 clips/s
+    epoch 5 step   150  loss=0.2178  lr=6.93e-05  rate=1237.1 clips/s
+    epoch 5 step   200  loss=0.2183  lr=5.60e-05  rate=1247.7 clips/s
+    epoch 5 step   250  loss=0.2138  lr=4.40e-05  rate=1254.1 clips/s
+    epoch 5 step   300  loss=0.2141  lr=3.34e-05  rate=1259.1 clips/s
+    epoch 5 step   350  loss=0.2155  lr=2.43e-05  rate=1263.4 clips/s
+    epoch 5 step   400  loss=0.2163  lr=1.65e-05  rate=1266.9 clips/s
+    epoch 5 step   450  loss=0.2156  lr=1.02e-05  rate=1269.7 clips/s
+    epoch 5 step   500  loss=0.2158  lr=5.43e-06  rate=1272.0 clips/s
+    epoch 5 step   550  loss=0.2162  lr=2.14e-06  rate=1273.4 clips/s
+    epoch 5 step   600  loss=0.2154  lr=3.50e-07  rate=1272.5 clips/s
+    epoch 5 done  avg_loss=0.2144  elapsed=31.8s
+  phase1_head val @epoch5  n= 8684  acc=0.7991  f1=0.7993  auc=0.8849  (tn=3465 fp=875 fn=870 tp=3474)
+<<< phase1_head best val AUC = 0.8888
+
+>>> phase2_unfrozen: 0 epochs, head_lr=0.0001, encoder_lr=1e-05, trainable params = 3,801,730
+<<< phase2_unfrozen best val AUC = -1.0000
+
+=== Final evaluation ===
+  val                      n= 8684  acc=0.8018  f1=0.8004  auc=0.8888  (tn=3513 fp=827 fn=894 tp=3450)
+  test_full                n= 8684  acc=0.8007  f1=0.7978  auc=0.8811  (tn=3538 fp=806 fn=925 tp=3415)
+  test_uuid_disjoint       n= 2144  acc=0.8083  f1=0.7827  auc=0.8920  (tn=993 fp=187 fn=224 tp=740)
+
+Stratified test metrics by augmentation tag:
+  test/aug1_noise          n= 2171  acc=0.8006  f1=0.8006  auc=0.8797  (tn=869 fp=217 fn=216 tp=869)
+  test/aug2_slow           n= 2171  acc=0.8019  f1=0.8024  auc=0.8794  (tn=868 fp=218 fn=212 tp=873)
+  test/aug3_fast           n= 2171  acc=0.8001  f1=0.7923  auc=0.8814  (tn=909 fp=177 fn=257 tp=828)
+  test/orig                n= 2171  acc=0.8001  f1=0.7957  auc=0.8854  (tn=892 fp=194 fn=240 tp=845)
+
+saved checkpoint -> /Users/ranjit/Home/filler-research/whisper-tiny-exp/train-exp/runs/v2_headonly/model.pt
+wrote summary -> /Users/ranjit/Home/filler-research/whisper-tiny-exp/train-exp/runs/v2_headonly/summary.json

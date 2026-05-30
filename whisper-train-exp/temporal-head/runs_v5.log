@@ -1,0 +1,32 @@
+run_dir = /Users/ranjit/Home/filler-research/asr-filler-exp/whisper-train-exp/temporal-head/runs/v5_temporal_30s
+device = mps
+loading cached features...
+  train: 40520  features shape=(40520, 60, 384)
+  val:   8684
+  test:  8684
+head params = 418,753  (in_dim=384, T=60)
+epoch   1  loss=0.4870  val_auc=0.8874  val_acc=0.7721  best=0.8874  elapsed=4.5s  *
+epoch   2  loss=0.3701  val_auc=0.9000  val_acc=0.8080  best=0.9000  elapsed=2.8s  *
+epoch   3  loss=0.3157  val_auc=0.8948  val_acc=0.8002  best=0.9000  elapsed=2.8s
+epoch   4  loss=0.2651  val_auc=0.8855  val_acc=0.7944  best=0.9000  elapsed=2.8s
+epoch   5  loss=0.2215  val_auc=0.8782  val_acc=0.7858  best=0.9000  elapsed=2.8s
+epoch   6  loss=0.1734  val_auc=0.8795  val_acc=0.7754  best=0.9000  elapsed=2.8s
+epoch   7  loss=0.1378  val_auc=0.8864  val_acc=0.7979  best=0.9000  elapsed=2.8s
+epoch   8  loss=0.0962  val_auc=0.8870  val_acc=0.7978  best=0.9000  elapsed=2.8s
+epoch   9  loss=0.0769  val_auc=0.8721  val_acc=0.7849  best=0.9000  elapsed=2.8s
+early stop at epoch 9 (no improvement for 7 epochs)
+
+best val AUC = 0.9000
+
+=== Final evaluation ===
+  val                      n= 8684  acc=0.8080  f1=0.8092  auc=0.9000  (tn=3482 fp=858 fn=809 tp=3535)
+  test_full                n= 8684  acc=0.8198  f1=0.8195  auc=0.8984  (tn=3566 fp=778 fn=787 tp=3553)
+  test_uuid_disjoint       n= 2144  acc=0.8251  f1=0.8019  auc=0.9103  (tn=1010 fp=170 fn=205 tp=759)
+
+Stratified test metrics by augmentation tag:
+  test/aug1_noise          n= 2171  acc=0.8130  f1=0.8129  auc=0.8952  (tn=883 fp=203 fn=203 tp=882)
+  test/aug2_slow           n= 2171  acc=0.8208  f1=0.8249  auc=0.8967  (tn=866 fp=220 fn=169 tp=916)
+  test/aug3_fast           n= 2171  acc=0.8231  f1=0.8182  auc=0.9010  (tn=923 fp=163 fn=221 tp=864)
+  test/orig                n= 2171  acc=0.8222  f1=0.8220  auc=0.9018  (tn=894 fp=192 fn=194 tp=891)
+
+saved -> /Users/ranjit/Home/filler-research/asr-filler-exp/whisper-train-exp/temporal-head/runs/v5_temporal_30s
